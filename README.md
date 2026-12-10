@@ -5,7 +5,7 @@
 ### `Developer | Problem Solver | Technology Enthusiast`
 
 </div>
-<div align='center'>
+
 ```text
 XXXXXXXK0kx     XXXXXXXXXX0       .OXXXX.  lXXXXXXXXXXXXXl  'kXWWWWNX0'
 WWWWkkk0WWWK    WWWWK00000k      :NWWWWW.  d0000XWWWN0000l xWWW0ldlk0Nx
@@ -16,7 +16,7 @@ WWWW.   oWWWK   WWWW.        dWWNNNNWWWWNNo     lWWWk             .OWWW
 WWWWlddkNWWWd   WWWW0OOOOOO  :ddddddXWWWld:     lWWWk      ON0kdxxlNWWW
 XXXXXXXXK0l'    XXXXXXXXXXX         lXXX.       xXXXd      oOKNWWWWNKl.
 ```
-</div>
+
 
 <div align="center">
 
