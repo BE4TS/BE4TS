@@ -52,12 +52,12 @@ I enjoy exploring how systems work, solving technical problems and developing pr
 
 | Area | Focus |
 |:---|:---|
-| Programming | <img src="https://skillicons.dev/icons?i=python,cpp,java&theme=dark" height="28" /> <br/> Python, C++, Java |
-| Backend Development | <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" height="28" /> <br/> FastAPI, REST APIs |
-| Databases | <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="28" /> <br/> PostgreSQL, SQL |
-| Cybersecurity | 🔐 <br/> Network security, ethical hacking |
-| Systems | <img src="https://skillicons.dev/icons?i=linux,bash&theme=dark" height="28" /> <br/> Linux, operating systems |
-| Development Tools | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="28" /> <br/> Git, GitHub, VS Code |
+| Programming | Python, C++, Java |
+| Backend Development | FastAPI, REST APIs |
+| Databases | PostgreSQL, SQL |
+| Cybersecurity | Network security, ethical hacking |
+| Systems | Linux, operating systems |
+| Development Tools | Git, GitHub, VS Code |
 
 ---
 
@@ -69,7 +69,6 @@ I enjoy exploring how systems work, solving technical problems and developing pr
 | `Personal AI System` | Personalized AI assistant powered by a locally hosted LLM, with no cloud dependency |
 | `Disk Sanitizer` | Secure data-erasure tool that completely wipes disk contents so they can't be recovered |
 
-> **Want to collaborate?** I'm open to teaming up for CTFs, hackathons, and building security tools.
 
 ---
 
