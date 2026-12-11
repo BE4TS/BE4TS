@@ -74,7 +74,7 @@ I enjoy exploring how systems work, solving technical problems and developing pr
 | `Personal AI System` | Personalized AI assistant powered by a locally hosted LLM, with no cloud dependency |
 | `Disk Sanitizer` | Secure data-erasure tool that completely wipes disk contents so they can't be recovered |
 
-> **Want to collaborate?** I'm open to teaming up for CTFs, hackathons, and building security tools.
+
 
 ---
 
